@@ -8,7 +8,7 @@ In general, a relatively broad task will be given a project name, which will be 
 * $Project#SectionLetterSubsection#SubsubsectionLetter_descriptive_title
 * $ can be either I for input or M for markdown
 
-Some shorthand for descriptive titles
+Some shorthand for descriptive titles:
 * mg = magnesium
 * q -> means quantum
 * c -> classical
