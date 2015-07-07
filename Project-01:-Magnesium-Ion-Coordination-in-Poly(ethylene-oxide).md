@@ -1,4 +1,7 @@
 # Summary
 The goal of this work is to determine the local environment surrounding a magnesium ion in poly(ethylene oxide).
 
-## Section A: Short PEO Oligomer and a single Mg+2
+## Section A: Short PEO Oligomer relaxation
+
+### Subsec 1: 
+Qchem relaxation of a N=7 PEO chain in vacuum.
