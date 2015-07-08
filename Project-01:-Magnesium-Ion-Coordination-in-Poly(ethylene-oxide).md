@@ -5,3 +5,7 @@ The goal of this work is to determine the local environment surrounding a magnes
 
 ### Subsec 1: 
 Qchem relaxation of a N=7 PEO chain in vacuum.
+
+
+### Subsec 2:
+Determine optimized geometry of one PEO N=7 oligomer  and Mg+2 in vacuum. The
