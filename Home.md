@@ -2,7 +2,7 @@
 The point of this wiki is to annotate the experiments/simulations present in my repo. This concept is in beta testing mode, and I'm unsure the best way to receive feedback. For the moment just go for it, comment on the wiki, edit the repo markup documents, and/or create an issue. After a trial period I will leave more detailed instructions. 
 
 ## Layout
-In general, a relatively broad task will be given a project name, which will be further broken down into sections and subsections as needed.
+In general, a relatively broad task will be given a project name, which will be further broken down into sections and subsections as needed. Markdown files in the repo will be linked in the wiki making things easier to find.
 
 ## Repository File Naming Convention
 * descriptive_title_$Project#SectionLetterSubsection#SubsubsectionLetter
