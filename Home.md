@@ -5,11 +5,13 @@ The point of this wiki is to annotate the experiments/simulations present in my 
 In general, a relatively broad task will be given a project name, which will be further broken down into sections and subsections as needed. Markdown files in the repo will be linked in the wiki making things easier to find.
 
 ## Repository File Naming Convention
-* descriptive_title_$Project#SectionLetterSubsection#SubsubsectionLetter
-* $ can be either I for input or M for markdown
+* descriptive_title_Project#SectionLetterSubsection#SubsubsectionLetter.$
+* $ can be either in for input, out for output, or markdown for well... markdown files
 
 Some shorthand for descriptive titles:
-* mg = magnesium
-* q -> means quantum
+* relax = relaxation
+* geo = geometry optimization
+* mg or Mg = magnesium
+* q -> quantum
 * c -> classical
 * PEO# -> # of monomers
