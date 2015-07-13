@@ -15,3 +15,9 @@ Some shorthand for descriptive titles:
 * q -> quantum
 * c -> classical
 * PEO# -> # of monomers
+
+## Viewing Previous Versions of a File
+* Open the file of interest
+* Hit the history tab
+* Select the specific version
+* If you prefer the standard github view, especially for markdown files, hit the view tab
