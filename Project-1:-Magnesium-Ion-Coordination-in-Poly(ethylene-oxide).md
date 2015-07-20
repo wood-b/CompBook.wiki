@@ -12,5 +12,5 @@ Determine optimized geometry of one PEO N=7 oligomer and Mg+2 in vacuum. Input f
 ### Ideas and to-do list
 The 1A2 system is proving difficult to converge for reasons listed in the markdown file, and I'm not sure the structure data will be all that useful. There really needs to be a systematic study of chain length and the resulting structure. 
 
-[] build polymer chains using
+- [ ] build polymer chains using
 
