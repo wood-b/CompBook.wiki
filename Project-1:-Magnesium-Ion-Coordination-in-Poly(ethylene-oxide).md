@@ -16,4 +16,5 @@ Try to converge a new system where the Mg ion can potentially coordinate with 6 
 The 1A2 system is proving difficult to converge for reasons listed in the markdown file, and I'm not sure the structure data will be all that useful. There really needs to be a systematic study of chain length and the resulting structure. 
 
 - [ ] build a polymer system using polymatic on NERSC
-- [ ] build a single chain using polymer modeler from nanohub 
+- [ ] build a single chain using polymer modeler from nano hub
+- [ ] improve upon the cage idea (determine if Mg prefers tetra or octahedral)
