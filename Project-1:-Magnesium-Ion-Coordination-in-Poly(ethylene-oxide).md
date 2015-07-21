@@ -9,7 +9,7 @@ Qchem relaxation of a N=7 PEO chain in vacuum.
 ### Subsec 2: ID -> [1A2](https://github.com/wood-b/CompBook/blob/master/project1/sectA/PEO7Mg_geo_1A2.markdown)
 Determine optimized geometry of one PEO N=7 oligomer and Mg+2 in vacuum.
 
-### Subsec 3: ID -> [1A3] 
+### Subsec 3: ID -> [1A3](https://github.com/wood-b/CompBook/blob/master/project1/sectA/cageMg_1A3.markdown) 
 Try to converge a new system where the Mg ion can potentially coordinate with 6 oxygens
 
 ### Ideas and to-do list
