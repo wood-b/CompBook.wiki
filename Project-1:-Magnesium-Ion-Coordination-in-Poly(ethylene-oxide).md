@@ -12,6 +12,9 @@ Determine optimized geometry of one PEO N=7 oligomer and Mg+2 in vacuum.
 ### Subsec 3: ID -> [1A3](https://github.com/wood-b/CompBook/blob/master/project1/sectA/cageMg_1A3.markdown) 
 Try to converge a new system where the Mg ion can potentially coordinate with 6 oxygens
 
+### Subsec 4: ID -> [1A4]
+Continuation of 1A3, relaxation of 4 short PEO strands. Also, trial run on NERSC. 
+
 ## Section B: Building a polymer melt using polymatic
 
 ### Subsec 1: ID -> [1B1]
