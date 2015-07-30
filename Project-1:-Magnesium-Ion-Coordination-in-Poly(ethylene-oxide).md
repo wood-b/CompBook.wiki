@@ -15,6 +15,9 @@ Try to converge a new system where the Mg ion can potentially coordinate with 6 
 ### Subsec 4: ID -> [1A4]
 Continuation of 1A3, relaxation of 4 short PEO strands. Also, trial run on NERSC. 
 
+#### subsubsec 4a: ID -> [1A4a]
+Although 1A4 didn't finish the geo optimization before it hit the 2 hour wall time, 1A4a will take the last set of atomic positions and restart the job using HF exchange and no correlation 
+
 ## Section B: Building a polymer melt using polymatic
 
 ### Subsec 1: ID -> [1B1]
