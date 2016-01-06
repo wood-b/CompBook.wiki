@@ -40,7 +40,7 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 * Object Oriented C++
 * Data analysis in Python
 
-### To-do list
+### To-do list (1/6/16)
 - [ ] add hydrogens
 - [ ] write Lammps input file
 - [ ] rewrite const class to allow for variable sigma values 
