@@ -29,3 +29,8 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 - [ ] build a polymer system using polymatic on NERSC
 - [ ] build a single chain using polymer modeler from nano hub
 - [ ] improve upon the cage idea (determine if Mg prefers tetra or octahedral coordination)
+
+## Section C: Rational Isomeric State (RIS) Model
+
+### Single PEO chains 
+### written functionally in C++
