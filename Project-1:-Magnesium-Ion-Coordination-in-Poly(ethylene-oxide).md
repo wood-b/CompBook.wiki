@@ -32,5 +32,12 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 
 ## Section C: Rational Isomeric State (RIS) Model
 
-### Single PEO chains 
+### Single PEO chains
+
 ### written functionally in C++
+project was abandoned for object oriented programming
+
+## Section D: RIS Model
+
+### 
+
