@@ -30,17 +30,26 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 - [ ] build a single chain using polymer modeler from nano hub
 - [ ] improve upon the cage idea (determine if Mg prefers tetra or octahedral coordination)
 
-## Section C: Rational Isomeric State (RIS) Model
+## Section C: Rotational Isomeric State (RIS) Model
 * Single PEO Chain
 * Written functionally in C++
 * Project was abandoned for object oriented programming
 
-## Section D: RIS Model
+## Section D: Rotational Isomeric State (RIS) Model
 * Single PEO Chain
+* hydrogens can be added (2/2/16 only works for N57 polymer due to chain end H) 
 * Object Oriented C++
 * Data analysis in Python
 
 ### To-do list (1/6/16)
-- [ ] add hydrogens
-- [ ] write Lammps input file
-- [ ] rewrite const class to allow for variable sigma values 
+- [x] add hydrogens
+- [x] write Lammps input file
+- [ ] rewrite const class to allow for variable sigma values
+
+## Lammps 1:
+
+### Pre:
+* Tcl script to generate lammps input via VMD topo tools 
+* Bash script to correct lammps data file
+
+ 
