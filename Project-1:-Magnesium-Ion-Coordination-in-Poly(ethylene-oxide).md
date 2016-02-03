@@ -46,10 +46,17 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 - [x] write Lammps input file
 - [ ] rewrite const class to allow for variable sigma values
 
-## Lammps 1:
+## Lammps 1 Molecular Dynamics:
 
 ### Pre:
 * Tcl script to generate lammps input via VMD topo tools 
 * Bash script to correct lammps data file
+
+* lammps input script (in.____)
+* lammps data file (data.____)
+* lammps dump files (df.____)
+* VMD pdf file (____.psf)
+
+
 
  
