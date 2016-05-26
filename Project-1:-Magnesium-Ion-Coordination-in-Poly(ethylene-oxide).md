@@ -35,7 +35,7 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 * Written functionally in C++
 * Project was abandoned for object oriented programming
 
-## Section D: Rotational Isomeric State (RIS) Model ***(C-C-O monomer)***
+## Section D: Rotational Isomeric State (RIS) Model C-C-O monomer
 * Single PEO Chain
 * hydrogens can be added (2/2/16 only works for N57 polymer due to chain end H) 
 * Object Oriented C++
@@ -46,7 +46,7 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 - [x] write Lammps input file
 - [ ] rewrite const class to allow for variable sigma values
 
-## Section E:  Rotational Isomeric State (RIS) Model ***(C-0-C Borodin monomer)***
+## Section E:  Rotational Isomeric State (RIS) Model C-0-C Borodin monomer
 * Single PEO Chain
 * hydrogens can be added (2/2/16 only works for N57 polymer due to chain end H) 
 * Object Oriented C++
