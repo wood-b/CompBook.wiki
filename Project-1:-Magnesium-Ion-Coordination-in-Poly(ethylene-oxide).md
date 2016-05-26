@@ -48,9 +48,7 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 
 ## Section E:  Rotational Isomeric State (RIS) Model C-0-C Borodin monomer
 * Single PEO Chain
-* hydrogens can be added (2/2/16 only works for N57 polymer due to chain end H) 
-* Object Oriented C++
-* Data analysis in Python
+* Neutral chain charge when using Borodin's fitted charges
 
 ## Lammps 1 Molecular Dynamics
 * lammps input script (in.____)
