@@ -61,9 +61,17 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 * Bash script to correct lammps data file
 
 ### To-do list (2/17/16)
-- [ ] write Lammps input with Borodin parameters
-- [ ] try using minimization to move overlapping atoms
-- [ ] use soft potential then Borodin potential
+- [x] write Lammps input with Borodin parameters
+- [x] try using minimization to move overlapping atoms
+- [x] use soft potential then Borodin potential
+
+## LammpsSC single chain
+
+### This folder should contain everything to take SC xyz file and run MD simulations in lammps
+* pre processing
+* Simulation input files
+* post processing
+
 
 
  
