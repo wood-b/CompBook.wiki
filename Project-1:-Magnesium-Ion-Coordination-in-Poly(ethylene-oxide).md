@@ -67,7 +67,8 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 
 ## lammpsSC single chain
 
-### This folder should contain everything to take SC xyz file and run MD simulations in lammps
+### This folder should contain everything to take a Borodin single chain xyz file and run MD simulations in lammps
+
 * pre processing
 * Simulation input files
 * post processing
