@@ -50,7 +50,7 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 * Single PEO Chain
 * Neutral chain charge when using Borodin's fitted charges
 
-## Lammps 1 Molecular Dynamics
+## lammps1 -> Molecular Dynamics
 * lammps input script (in.____)
 * lammps data file (data.____)
 * lammps dump files (df.____)
@@ -65,7 +65,7 @@ The 1A2 system is proving difficult to converge for reasons listed in the markdo
 - [x] try using minimization to move overlapping atoms
 - [x] use soft potential then Borodin potential
 
-## LammpsSC single chain
+## lammpsSC single chain
 
 ### This folder should contain everything to take SC xyz file and run MD simulations in lammps
 * pre processing
